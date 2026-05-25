@@ -1,0 +1,22 @@
+{
+  "name": "win95",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx tailwindcss -i ./assets/css/main.css -o ./assets/css/style.css",
+    "watch": "npx tailwindcss -i ./assets/css/main.css -o ./assets/css/style.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.14"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  },
+  "type": "commonjs"
+}

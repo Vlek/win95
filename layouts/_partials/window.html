@@ -1,0 +1,28 @@
+{{- /*
+Renders a window for the given menu ID.
+
+@context {page} page The current page.
+@context {string} menuID The menu ID.
+
+@example: {{ partial "window.html" (dict "image" "images/test.png" "name" "hello world" .) }}
+*/}}
+
+{{- $window_title := .title }}
+{{- $window_icon := .icon }}
+
+<div class="window">
+  <div class="windowTitleBar flex select-none">
+    {{ $icon := resources.Get $window_icon }}
+    <div class="w-1 flex-none"></div>
+    <img src="{{ $icon.Permalink }}" class="w-5 flex-none select-none"/>
+    <div class="w-1 flex-none"></div>
+    <p>{{ $window_title }}</p>
+
+    <button onclick="this.parentElement.parentElement.remove();" type="button" class="windowCloseButton w-1 flex-none select-none">X</button>
+    <div class="w-1 flex-none"></div>
+  </div>
+  <div class="windowMenuBar">
+  </div>
+  <div class="windowContent">
+  </div>
+</div>

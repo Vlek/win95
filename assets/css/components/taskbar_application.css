@@ -1,0 +1,16 @@
+.applicationTrayWindow {
+  background-color: red;
+  color: purple;
+  border-color: white;
+  border-width: 2px;
+  border-style: inset;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50%;
+}
+
+.applicationTrayWindow p {
+  background-color: red;
+  color: purple;
+}

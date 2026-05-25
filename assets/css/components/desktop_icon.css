@@ -1,0 +1,26 @@
+.desktopIcon {
+  color: white;
+  
+  width: 120px;
+  height: 90px;
+
+  margin-top: 10px;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  text-align: center;
+  line-height: 1.0;
+}
+
+.desktopIcon img {
+  padding-bottom: 0px;
+}
+
+.desktopIcon p {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  min-height: 32px;
+}

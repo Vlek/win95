@@ -1,0 +1,27 @@
+{{- /*
+Renders a menu for the given menu ID.
+
+@context {page} page The current page.
+@context {string} menuID The menu ID.
+
+@example: {{ partial "desktop_icon.html" (dict "image" "images/test.png" "name" "hello world" .) }}
+*/}}
+
+{{- $icon_name := .name }}
+{{- $icon_image := .image }}
+{{- $icon_app := .window }}
+
+<div class="desktopIcon" >
+  {{ $icon := resources.Get $icon_image }}
+  <img
+    src="{{ $icon.Permalink }}"
+    ondblclick="
+      const template = document.createElement('template');
+      template.innerHTML = '{{ partial "window.html" (dict "title" $icon_name "icon" $icon_image) }}';
+console.log(template.content.firstChild);
+      document
+        .getElementById('windows')
+        .append(template.content.firstElementChild);"
+  />
+  <p>{{ $icon_name }}</p>
+</div>

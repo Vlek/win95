@@ -1,0 +1,56 @@
+.window {
+  background-color: #C0C0C0;
+  
+  width: 600px;
+  height: 400px;
+  
+  position: absolute;
+  left: 200px;
+  top: 100px;
+  
+  border-color: black;
+  border-width: 2px;
+  border-style: outset;
+  border-top: 2px solid white;
+  border-left: 2px solid white;
+  
+}
+
+.windowTitleBar {
+  background-color: darkblue;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  margin: 1px;
+  cursor: move;
+}
+
+.windowTitleBar img {
+  height: 20px;
+}
+
+.windowTitleBar p {
+  text-align: center;
+  vertical-align: middle;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.windowTitleBar button {
+  background-color: #C0C0C0;
+  height: 70%;
+  width: 20px;
+  color: black;
+  margin-left: auto;
+  border-color: black;
+  border-width: 2px;
+  border-style: outset;
+  border-top: 2px solid white;
+  border-left: 2px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+}

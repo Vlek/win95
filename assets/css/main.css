@@ -1,0 +1,27 @@
+@import "components/header.css";
+@import "components/footer.css";
+@import "components/taskbar.css";
+@import "components/desktop_icon.css";
+@import "components/window.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: ms95;
+  src: url("../fonts/w95f.woff2") format('woff2');
+}
+
+html {
+  font-family: "ms95", sans-serif;
+}
+
+body {
+  background-color: #008080;
+  color: #222;
+  font-family: "ms95", sans-serif;
+  line-height: 1.5;
+  min-width: fit-content;
+  margin: 0;
+}

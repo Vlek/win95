@@ -1,0 +1,30 @@
+{{ define "main" }}
+<div id="appIcons">
+  {{ partial "desktop_icon.html" (dict "image" "images/mycomputer.png" "name" "My Computer" "window" "fileexplorer") }}
+  {{ partial "desktop_icon.html" (dict "image" "images/recyclebin.png" "name" "Recycle Bin" "window" "recyclebin") }}
+  {{ partial "desktop_icon.html" (dict "image" "images/internetexplorer.png" "name" "Internet Explorer" "window" "internetexplorer") }}
+</div>
+<div id="windows">
+</div>
+<div id="taskbar" class="flex">
+  <div class="w-1 flex-none"></div>
+  <div id="startButton" class="w-25 flex-none flex">
+    <div class="w-1 flex-none"></div>
+    {{ $win_ico := resources.Get "images/windows_icon.png" }}
+    <img src="{{ $win_ico.Permalink }}" style="height: 15px;"/>
+    <div class="w-1 flex-none"></div>
+    <p>Start</p>
+    <div class="w-1 flex-none"></div>
+  </div>
+  <div class="w-1 flex-none"></div>
+  <div id="applications" class="flex-1 flex"> 
+  </div>
+  <div class="w-1 flex-none"></div>
+  <div id="systemTray" class="w-22 flex-none flex">
+    <div class="w-3 flex-none"></div>
+    <div id="clock" class="w-15 flex-none"></div>
+    <div class="w-3 flex-none"></div>
+  </div>
+  <div class="w-1 flex-none"></div>
+</div>
+{{ end }}
